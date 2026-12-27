@@ -10,6 +10,7 @@ Josh's recipe library. One markdown file per recipe, filed by category. Sides ar
 | `mains/` | Single-dish dinners, with their sides |
 | `salads/` | Salads that stand as the dish |
 | `appetizers/` | Starters and party bites |
+| `breads/` | Yeasted and sourdough loaves, quick breads |
 | `desserts/` | Sweets and dessert components |
 | `preserves/` | Jams, pickles, ferments and hot sauces |
 | `menus/` | Multi-dish holiday and dinner-party menus |
@@ -49,6 +50,10 @@ File names are descriptive kebab-case. Add a new folder only when a recipe fits 
 
 - [Party Baked Cheese Duo: Brie en Croûte & Bacon-Camembert Sun](appetizers/brie-en-croute-bacon-camembert-sun.md)
 - [Palo-Style Cep Mushroom Cream Sauce (with Crisped Gnocchi)](appetizers/palo-cep-mushroom-cream-sauce.md)
+
+### Breads
+
+- [White Mountain Dutch Oven Boule (with Italian Bread Variation)](breads/white-mountain-dutch-oven-boule.md)
 
 ### Desserts
 
