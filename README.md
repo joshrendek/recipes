@@ -44,6 +44,7 @@ File names are descriptive kebab-case. Add a new folder only when a recipe fits 
 
 - [Chimichurri Dense Bean Salad](salads/chimichurri-bean-salad.md)
 - [Mediterranean White Bean Salad](salads/mediterranean-white-bean-salad.md)
+- [Sonoma-Style Chicken Salad (Whole Foods Deli Dupe)](salads/sonoma-chicken-salad-whole-foods-dupe.md)
 - [Spicy Thai-ish Bean Salad](salads/spicy-thai-bean-salad.md)
 - [Yam Neua (Thai Grilled Beef Salad)](salads/thai-grilled-beef-salad-yam-neua.md)
 
