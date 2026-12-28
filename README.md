@@ -33,6 +33,7 @@ File names are descriptive kebab-case. Add a new folder only when a recipe fits 
 ### Mains
 
 - [Beef Shank Crepinette with Red Wine Roasted Vegetables & Aligot](mains/beef-shank-crepinette-aligot.md)
+- [Chicken Al Pastor Meal Prep (Quick Tacos)](mains/chicken-al-pastor-taco-meal-prep.md)
 - [Simple Chicken Panang Curry with Broccolini (Mae Ploy)](mains/chicken-panang-curry.md)
 - [Gluten-Free Garlic Naan (Cast Iron) with Mild Butter Chicken](mains/gluten-free-garlic-naan-mild-butter-chicken.md)
 - [Keema Dal (Spiced Ground Meat & Red Lentils)](mains/keema-dal.md)
