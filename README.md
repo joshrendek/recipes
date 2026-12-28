@@ -62,6 +62,7 @@ File names are descriptive kebab-case. Add a new folder only when a recipe fits 
 - [Glossy Berry Gel Cupcake Topping](desserts/berry-gel-cupcake-topping.md)
 - [Blueberry Mochi (Blueberry Daifuku)](desserts/blueberry-mochi-daifuku.md)
 - [Poached Candied Plums with Cardamom Cream & Candied Mint](desserts/poached-candied-plums-cardamom-cream.md)
+- [Quick Stovetop Vanilla Custard](desserts/quick-stovetop-vanilla-custard.md)
 - [Strawberry Mochi (Strawberry Daifuku)](desserts/strawberry-mochi-daifuku.md)
 
 ### Preserves
