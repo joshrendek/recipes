@@ -56,6 +56,7 @@ File names are descriptive kebab-case. Add a new folder only when a recipe fits 
 ### Breads
 
 - [Cinnamon Raisin Sourdough Boule](breads/cinnamon-raisin-sourdough-boule.md)
+- [Garlic Clove Sourdough Discard Focaccia](breads/garlic-clove-sourdough-discard-focaccia.md)
 - [Gluten-Free Japanese Milk Bread, High-Rise (Plain or Cinnamon Raisin)](breads/gluten-free-japanese-milk-bread.md)
 - [Buttery Japanese Milk Bread (Plain or Cinnamon Raisin)](breads/japanese-milk-bread.md)
 - [No-Yeast Sandwich Bread](breads/no-yeast-sandwich-bread.md)
