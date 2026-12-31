@@ -39,6 +39,7 @@ File names are descriptive kebab-case. Add a new folder only when a recipe fits 
 - [Keema Dal (Spiced Ground Meat & Red Lentils)](mains/keema-dal.md)
 - [Panang Chicken & French Toast (Thai Chicken and Waffles)](mains/panang-chicken-french-toast.md)
 - [Rosé-Honey Chicken Thighs with Snow Pea Salad & Honeycomb Goat Cheese](mains/rose-honey-chicken-thighs-snow-pea-salad.md)
+- [Steak-Fond Peppercorn Cream Sauce for Ravioli](mains/steak-fond-peppercorn-cream-sauce-ravioli.md)
 
 ### Salads
 
