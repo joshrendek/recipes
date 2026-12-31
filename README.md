@@ -90,3 +90,7 @@ File names are descriptive kebab-case. Add a new folder only when a recipe fits 
 ### Reference
 
 - [Kitchen Ratios & Rules](reference/kitchen-ratios-cheat-sheet.md)
+
+## License
+
+[MIT + No Claude (MITNC-1.0)](LICENSE).
