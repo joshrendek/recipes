@@ -1,24 +1,22 @@
 # Cuban Mojo Chicken Thighs with Charred Onions & Black Beans
 
-Boneless thighs marinated in a smooth garlic-citrus paste, roasted hot, brushed with a reduced orange-honey glaze, and broiled for char. Same oven-then-broiler method as the [al pastor meal prep](chicken-al-pastor-taco-meal-prep.md), adjusted because mojo is thinner and more acidic than adobo: most of the citrus goes into the glaze and a fresh finishing sauce rather than the marinade. Roasted onions cook on the second pan, and Cuban-style black beans freeze flat next to the chicken. No chiles, so it's mild.
+Boneless thighs marinated in a smooth paste of Badia Mojo Rub, fresh garlic, and orange, roasted hot, brushed with a reduced orange-honey glaze, and broiled for char. Same oven-then-broiler method as the [al pastor meal prep](chicken-al-pastor-taco-meal-prep.md), adjusted because mojo is thinner and more acidic than adobo: most of the citrus goes into the glaze and a fresh finishing sauce rather than the marinade. Roasted onions cook on the second pan, and Cuban-style black beans freeze flat next to the chicken. Mild: the only possible heat is the "peppers" on the rub's label.
 
-**Serves:** 6 · **Active:** ~45 min · **Marinate:** 4–24 hr · **Cook:** ~30 min · **From the freezer:** ~10 min once thawed
+**Serves:** 6 · **Active:** ~45 min · **Marinate:** 4–12 hr · **Cook:** ~30 min · **From the freezer:** ~10 min once thawed
 
 ## Ingredients
 
-Citrus for the whole recipe: about 3 oranges and 3 limes. Zest one orange before juicing.
+Citrus for the whole recipe: about 3 oranges and 2 limes.
 
 ### Chicken and mojo paste
 - 1.36 kg (3 lb) boneless skinless chicken thighs
 - 60 ml (¼ cup) extra virgin olive oil
-- 12 garlic cloves (~50 g, about 1 head)
-- 6 g (1 tbsp) orange zest, from 1 orange
+- 17 g (2 tbsp) Badia Mojo Rub Citrus Blend
+- 6 garlic cloves (~25 g)
 - 45 ml (3 tbsp) orange juice
-- 15 ml (1 tbsp) lime juice
-- 10 g kosher salt (~3½ tsp Diamond / 2 tsp Morton)
+- 7.5 g kosher salt (~2½ tsp Diamond / 1½ tsp Morton)
 - 6 g (2 tsp) ground cumin
 - 3 g (1 tbsp) dried oregano
-- 2 g (¾ tsp) black pepper
 
 ### Charred onions
 - 500 g yellow onions (about 2 large), cut into ½-inch half-moons
@@ -53,8 +51,8 @@ Citrus for the whole recipe: about 3 oranges and 3 limes. Zest one orange before
 
 ## Steps
 
-1. **Blend the mojo paste.** Blend the olive oil, garlic, orange zest, orange juice, lime juice, salt, cumin, oregano, and pepper until completely smooth, about 1 minute. Bits of garlic left whole will burn under the broiler.
-2. **Marinate.** Trim the thighs and open up thick ones so they lie flat. Put them in a gallon zip bag with all of the paste, press out the air, and refrigerate flat for 4–24 hours.
+1. **Blend the mojo paste.** Blend the olive oil, mojo rub, garlic, orange juice, salt, cumin, and oregano until completely smooth, about 1 minute. Bits of garlic, fresh or dried, burn under the broiler.
+2. **Marinate.** Trim the thighs and open up thick ones so they lie flat. Put them in a gallon zip bag with all of the paste, press out the air, and refrigerate flat for 4–12 hours. Don't go longer; the rub is high in citric acid.
 3. **Simmer the beans.** Cook the diced onion and green pepper in the olive oil over medium heat until soft, about 8 minutes. Add the garlic, cumin, and oregano for 1 minute, then the beans, bay leaf, and water. Simmer 15 minutes, mashing about a quarter of the beans, until creamy but still loose. Pull the bay leaf, stir in the vinegar, and taste for salt.
 4. **Reduce the glaze.** Simmer the orange juice, lime juice, and honey in a small pan until syrupy and down to about 60 ml (¼ cup), 6–9 minutes. Watch it at the end.
 5. **Roast.** Heat the oven to 450°F (230°C) with racks in the upper third and the middle. Line two sheet pans with foil. Wipe thick clumps of paste off the chicken and lay it in a single layer on one pan. Toss the half-moon onions with the oil and salt on the other. Roast 18–22 minutes with the chicken on the upper rack, stirring the onions once, until the chicken reads 175°F (80°C).
@@ -68,20 +66,22 @@ Citrus for the whole recipe: about 3 oranges and 3 limes. Zest one orange before
 | Variation | Calories | Protein | Fat | Carb | Fiber | Sodium |
 |---|---|---|---|---|---|---|
 | Chicken, onions + beans (as written) | ~700 kcal | 53 g | 37 g | 44 g | ~12 g | ~1,260 mg |
-| As written + ¾ cup cooked white rice | ~855 kcal | 56 g | 37 g | 77 g | ~13 g | ~1,265 mg |
-| Chicken breast, onions + beans | ~645 kcal | 61 g | 25 g | 44 g | ~12 g | ~1,150 mg |
+| As written + ¾ cup cooked white rice | ~855 kcal | 56 g | 37 g | 77 g | ~13 g | ~1,260 mg |
+| Chicken breast, onions + beans | ~645 kcal | 61 g | 25 g | 44 g | ~12 g | ~1,145 mg |
 | Chicken + onions only | ~545 kcal | 44 g | 34 g | 19 g | ~2 g | ~965 mg |
 | Black beans only | ~155 kcal | 8 g | 3 g | 25 g | ~10 g | ~295 mg |
 
-Estimated from USDA raw-weight values. Assumes all of the paste, glaze, pan juices, and fresh mojo are eaten, so calories, fat, and sodium are an upper bound; some of the paste and oil stays on the foil. No salt is counted for the beans beyond what's left in rinsed canned beans.
+Estimated from USDA raw-weight values and the rub's label sodium (40 mg per ¼ tsp). Assumes all of the paste, glaze, pan juices, and fresh mojo are eaten, so calories, fat, and sodium are an upper bound; some of the paste and oil stays on the foil. No salt is counted for the beans beyond what's left in rinsed canned beans.
 
 The beans supply most of the fiber (~10 of ~12 g) and ~8 g of the protein. About 18 g of the fat is olive oil. Cutting the paste oil to 2 tbsp saves ~40 kcal and ~4.5 g fat per serving.
 
-**Sodium:** ~1,260 mg per serving. The 10 g of salt in the paste is ~645 mg of that, the canned beans ~295 mg, and the chicken itself ~215 mg. Cutting the paste salt to 6 g drops ~260 mg per serving; no-salt-added beans cut most of the bean portion. No soy sauce, so coconut aminos don't apply.
+**Sodium:** ~1,260 mg per serving. The 7.5 g of salt in the paste is ~485 mg of that, the canned beans ~295 mg, the chicken itself ~215 mg, and the mojo rub ~160 mg. Cutting the paste salt to 4 g drops ~225 mg per serving; no-salt-added beans cut most of the bean portion. No soy sauce, so coconut aminos don't apply.
 
 ## Notes
 
-- **Why so little juice in the marinade:** a long soak in a lot of citrus turns chicken mushy on the surface, and extra liquid keeps it from browning. The paste holds ¼ cup for 3 lb of chicken; the rest goes on after the roast.
+- **Mojo rub:** use the dry rub, not Badia's bottled Mojo Marinade, which is mostly juice and vinegar and works against the char. The rub already has salt and citric acid, so the paste has less added salt and no lime juice. If your jar lists more than 40 mg sodium per ¼ tsp, cut the kosher salt further.
+- **From scratch, no rub:** replace the rub with 6 more garlic cloves (12 total), 6 g (1 tbsp) orange zest, 1 tbsp lime juice, and 2 g (¾ tsp) black pepper, and raise the kosher salt to 10 g (~3½ tsp Diamond / 2 tsp Morton). That version can marinate up to 24 hours and has no chiles at all. Nutrition is about the same.
+- **Why so little juice in the marinade:** a long soak in a lot of citrus turns chicken mushy on the surface, and extra liquid keeps it from browning. Most of the juice goes on after the roast.
 - **Sour orange:** if you find it (naranja agria), use it in place of all the orange and lime juice. Increase the honey in the glaze to 1½ tbsp, since it has little sugar of its own.
 - **Fridge and freezer space:** one gallon bag lying flat for the marinade, then six flat quart bags that stack or file upright. Keeps 4 days refrigerated or up to 3 months frozen. Tight on room: cook the beans another day from the pantry and freeze only the three chicken bags.
 - **Reheat the chicken:** thaw overnight in the fridge or in a bowl of cold water. Crisp in a very hot skillet in a single layer, 60–90 seconds before flipping, until it reaches 165°F (74°C).
@@ -89,4 +89,4 @@ The beans supply most of the fiber (~10 of ~12 g) and ~8 g of the protein. About
 - **Fresh mojo for later bags:** for each 2-serving bag, mix 2 tsp each orange juice, lime juice, and olive oil with a little grated garlic, cilantro, and salt. Keep any extra refrigerated and use within 3 days; raw garlic in oil shouldn't sit at room temperature.
 - **Rice:** cook it fresh, or freeze it flat in its own bag and microwave with a splash of water.
 - **Chicken breast:** pound to an even ½ inch, start checking at 12 minutes, and move to the glaze and broiler at about 155°F so it finishes at 165°F (74°C).
-- **Gluten-free:** as written, yes. Check the labels on the canned beans and spices.
+- **Gluten-free:** as written, yes. The rub is sold as gluten-free; check the labels on the canned beans and spices.
